@@ -10,7 +10,7 @@
         header {
             background-color:pink;
             color:black;
-            padding: 40px;
+            padding: 10px;
         }
 
         /* 2. Estiliza o <nav> */
@@ -22,7 +22,7 @@
         /* 3. Estiliza o <main> */
         main {
             background-color:black;
-            padding: 10px;
+            padding: 5px;
         }
 
         /* 4. Estiliza o <article> */
@@ -44,7 +44,7 @@
             background-color: black;
             color: black;
             text-align:pink;
-            padding: 30px;
+            padding: 10px;
         }
     </style>
 </head>
@@ -68,11 +68,11 @@
 
     <aside>
         <h3>Links Extras</h3>
-        <p>Conteúdo lateral.</p>
+        <p>lateral_ MOANA.</p>
     </aside>
 
     <footer>
-        <p>Rodapé do site</p>
+        <p>Rodapé</p>
     </footer>
 
 </body>
