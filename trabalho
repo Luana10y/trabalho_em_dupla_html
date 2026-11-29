@@ -4,72 +4,97 @@
     <meta charset="UTF-8">
     <title>Meu Site Semântico</title>
 
-    <!-- TODO O CSS FICA AQUI DENTRO -->
     <style>
+        body {
+            display: grid;
+            grid-template-columns: 250px 1fr; /* Coluna 1 (lateral) fixa, Coluna 2 (conteúdo) ocupa o resto */
+            grid-template-rows: auto auto 1fr auto; /* Linhas: header, nav, conteúdo, footer */
+            grid-template-areas:
+                "topo topo"
+                "menu menu"
+                "lateral principal"
+                "rodape rodape";
+            gap: 10px; /* Espaço entre os blocos, igual no desenho */
+            min-height: 100vh;
+            margin: 10px;
+        }
+
         /* 1. Estiliza o <header> */
         header {
-            background-color:pink;
-            color:black;
+            grid-area: topo;
+            background-color: pink;
+            color: black;
             padding: 10px;
         }
 
         /* 2. Estiliza o <nav> */
         nav {
-            background-color:purple;
-            padding: 30px;
+            grid-area: menu;
+            background-color: purple;
+            padding: 15px;
         }
 
-        /* 3. Estiliza o <main> */
+        /* 3. Estiliza o <aside> (Barra Lateral da Esquerda) */
+        aside {
+            grid-area: lateral;
+            background-color: pink;
+            padding: 25px;
+        }
+
+        /* 4. Estiliza o <main> (Área dos dois blocos empilhados) */
         main {
-            background-color:black;
-            padding: 5px;
+            grid-area: principal;
+            background-color: black;
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px; /* Espaço entre os dois blocos internos */
         }
 
-        /* 4. Estiliza o <article> */
+        /* 5. Estiliza os <article> (Os 2 blocos um sobre o outro) */
         article {
-            background-color:green;
+            background-color: red;
             border: 3px solid gray;
             padding: 15px;
-            margin-bottom: 10px;
-        }
-
-        /* 5. Estiliza o <aside> */
-        aside {
-            background-color:pink;
-            padding: 25px;
+            flex: 1; /* Faz os dois blocos dividirem a altura igualmente */
         }
 
         /* 6. Estiliza o <footer> */
         footer {
+            grid-area: rodape;
             background-color: black;
-            color: black;
-            text-align:pink;
+            color: pink;
+            text-align: center;
             padding: 10px;
         }
     </style>
 </head>
 <body>
 
-    <!-- AS TAGS SEMÂNTICAS FICAM LIMPAS AQUI NO BODY -->
     <header>
         <h1>Meu Site</h1>
     </header>
 
     <nav>
-        <a href="#">Home</a> | <a href="#">Contato</a>
+        <a href="#" style="color: white;">Home</a> | <a href="#" style="color:black;">Contato</a>
     </nav>
-
-    <main>
-        <article>
-            <h2>Notícia 1</h2>
-            <p>Texto da notícia...</p>
-        </article>
-    </main>
 
     <aside>
         <h3>Links Extras</h3>
         <p>lateral_ MOANA.</p>
     </aside>
+
+    <main>
+        <article>
+            <h2>Notícia 1</h2>
+            <p>Texto da primeira notícia (bloco de cima)...</p>
+        </article>
+
+        <article>
+            <h2>Notícia 2</h2>
+            <p>Texto da segunda notícia (bloco de baixo)...</p>
+        </article>
+    </main>
 
     <footer>
         <p>Rodapé</p>
@@ -77,6 +102,4 @@
 
 </body>
 </html>
-
-
-
+ 
