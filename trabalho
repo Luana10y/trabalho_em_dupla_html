@@ -53,7 +53,7 @@
 
         /* 5. Estiliza os <article> (Os 2 blocos um sobre o outro) */
         article {
-            background-color: red;
+            background-color: pink ;
             border: 3px solid gray;
             padding: 15px;
             flex: 1; /* Faz os dois blocos dividirem a altura igualmente */
