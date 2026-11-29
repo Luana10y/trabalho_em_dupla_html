@@ -1,44 +1,79 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <title>Exemplo de HTML Semântico</title>
+    <meta charset="UTF-8">
+    <title>Meu Site Semântico</title>
+
+    <!-- TODO O CSS FICA AQUI DENTRO -->
+    <style>
+        /* 1. Estiliza o <header> */
+        header {
+            background-color: navy;
+            color: white;
+            padding: 20px;
+        }
+
+        /* 2. Estiliza o <nav> */
+        nav {
+            background-color: lightgray;
+            padding: 10px;
+        }
+
+        /* 3. Estiliza o <main> */
+        main {
+            background-color: #f9f9f9;
+            padding: 20px;
+        }
+
+        /* 4. Estiliza o <article> */
+        article {
+            background-color: white;
+            border: 1px solid gray;
+            padding: 15px;
+            margin-bottom: 10px;
+        }
+
+        /* 5. Estiliza o <aside> */
+        aside {
+            background-color: #eee;
+            padding: 15px;
+        }
+
+        /* 6. Estiliza o <footer> */
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
 </head>
 <body>
 
-  <!-- Cabeçalho principal da página -->
-  <header>
-    <h1>Meu Site Semântico</h1>
+    <!-- AS TAGS SEMÂNTICAS FICAM LIMPAS AQUI NO BODY -->
+    <header>
+        <h1>Meu Site</h1>
+    </header>
+
     <nav>
-      <ul>
-        <li><a href="#inicio">Início</a></li>
-        <li><a href="#sobre">Sobre</a></li>
-        <li><a href="#contato">Contato</a></li>
-      </ul>
+        <a href="#">Home</a> | <a href="#">Contato</a>
     </nav>
-  </header>
 
-  <!-- Conteúdo principal -->
-  <main>
-    <section id="inicio">
-      <h2>Bem-vindo</h2>
-      <article>
-        <h3>Artigo em destaque</h3>
-        <p>Este é um exemplo de conteúdo independente e auto-contido.</p>
-      </article>
-    </section>
+    <main>
+        <article>
+            <h2>Notícia 1</h2>
+            <p>Texto da notícia...</p>
+        </article>
+    </main>
 
-    <!-- Barra lateral com informações complementares -->
     <aside>
-      <h3>Saiba mais</h3>
-      <p>Conteúdos relacionados ou propagandas ficam bem aqui.</p>
+        <h3>Links Extras</h3>
+        <p>Conteúdo lateral.</p>
     </aside>
-  </main>
 
-  <!-- Rodapé da página -->
-  <footer>
-    <p>&copy; 2026 - Todos os direitos reservados.</p>
-  </footer>
+    <footer>
+        <p>Rodapé do site</p>
+    </footer>
 
 </body>
 </html>
