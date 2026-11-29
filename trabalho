@@ -44,7 +44,7 @@
         /* 4. Estiliza o <main> (Área dos dois blocos empilhados) */
         main {
             grid-area: principal;
-            background-color: pink;
+            background-color: black;
             padding: 10px;
             display: flex;
             flex-direction: column;
