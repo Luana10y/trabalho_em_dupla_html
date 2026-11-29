@@ -10,32 +10,32 @@
         header {
             background-color: navy;
             color: white;
-            padding: 20px;
+            padding: 40px;
         }
 
         /* 2. Estiliza o <nav> */
         nav {
-            background-color: lightgray;
-            padding: 10px;
+            background-color:purple;
+            padding: 30px;
         }
 
         /* 3. Estiliza o <main> */
         main {
-            background-color: #f9f9f9;
+            background-color:black;
             padding: 20px;
         }
 
         /* 4. Estiliza o <article> */
         article {
-            background-color: white;
-            border: 1px solid gray;
+            background-color:green;
+            border: 3px solid gray;
             padding: 15px;
             margin-bottom: 10px;
         }
 
         /* 5. Estiliza o <aside> */
         aside {
-            background-color: #eee;
+            background-color:pink;
             padding: 15px;
         }
 
