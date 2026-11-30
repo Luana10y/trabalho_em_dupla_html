@@ -76,7 +76,7 @@
     </header>
 
     <nav>
-        <a href="#" style="color: black;">Home</a> | <a href="#" style="color:black;">Contato</a>
+   <a href="#" style="color: black;">Home</a> | <a href="#" style="color:black;">Contato</a>
     </nav>
 
     <aside>
@@ -87,6 +87,11 @@
     <main>
         <article>
             <h2>Notícia 1</h2>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg5JPUFkscPVwckvJ3aHazhqkOJlZkaoaoTl_WlGtcBw&s=10" alt="Descrição da imagem da Notícia 1">
+
+
+
+
             <p>Texto da primeira notícia (bloco de cima)...</p>
         </article>
 
