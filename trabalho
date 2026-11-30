@@ -76,7 +76,7 @@
     </header>
 
     <nav>
-        <a href="#" style="color: white;">Home</a> | <a href="#" style="color:black;">Contato</a>
+        <a href="#" style="color: black;">Home</a> | <a href="#" style="color:black;">Contato</a>
     </nav>
 
     <aside>
