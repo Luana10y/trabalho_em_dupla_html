@@ -30,7 +30,7 @@
         /* 2. Estiliza o <nav> */
         nav {
             grid-area: menu;
-            background-color: purple;
+            background-color: red;
             padding: 15px;
         }
 
