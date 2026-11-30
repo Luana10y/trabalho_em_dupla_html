@@ -25,7 +25,8 @@
             background-color: pink;
             color: black;
             padding: 10px;
- <img src="https://dublagem.fandom.com/wiki/Moranguinho" alt="">
+<img src="https://static.wikia.nocookie.net/dublagem/images/..." alt="Personagem Moranguinho">
+
         }
 
         /* 2. Estiliza o <nav> */
